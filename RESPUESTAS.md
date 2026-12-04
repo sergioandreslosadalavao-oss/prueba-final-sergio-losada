@@ -22,7 +22,7 @@ Si se agrega una funcionalidad nueva seria la version 1.3.0, pero si se corrige 
 El pull request funciona como una tarea enviada para que otro integrante califique y valide que se resolvio,para seguido de esto, poder fusionar, o hacer merge
 
 
-e. ¿Qué tipo de archivos no se deben subir a un repositorio y cómo se evita?
+## e. ¿Qué tipo de archivos no se deben subir a un repositorio y cómo se evita?
 
 Generalmente se evita los archivos que manejen credenciales impoortes, como los .env que manejan contraseñas, usuarios, etc...
  
